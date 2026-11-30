@@ -324,6 +324,7 @@
                                 <tr>
                                     <td style="padding-bottom: 2px;">
                                         <span style="font-family: Georgia, 'Times New Roman', serif; font-size: 16px; font-weight: bold; color: #14294A; letter-spacing: 0.5px;">
+                                            Guilherme Frignani
                                             Sabrina Frignani
                                         </span>
                                         <span style="font-size: 12px; color: #777777; margin-left: 6px;">|</span>
@@ -585,12 +586,19 @@
         </div>
 
         <!-- ==========================================
-             OPÇÃO 4: MINIMALISTA EUROPEU CLEAN (RESPONSIVA)
+             OPÇÃO 4: MINIMALISTA EUROPEU CLEAN (FRANÇAIS & RESPONSIVA)
              ========================================== -->
         <div id="tab-3" class="tab-content">
-            <div class="model-description">Ultra-leve e compacta: cabe perfeitamente em telas de 320px a 400px sem quebra feia de layout.</div>
+            <div class="model-description" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+                <span>Version Française (Luxembourg / International) : Ultra-légère et compacte, optimisée pour smartphones.</span>
+                <div style="display: flex; gap: 6px;">
+                    <button class="sim-btn active" id="lang-fr" onclick="changeMinimalistLang('fr')">🇫🇷 Français</button>
+                    <button class="sim-btn" id="lang-pt" onclick="changeMinimalistLang('pt')">🇵🇹 Português</button>
+                    <button class="sim-btn" id="lang-en" onclick="changeMinimalistLang('en')">🇬🇧 English</button>
+                </div>
+            </div>
             <div class="signature-card" id="sig-3">
-                <!-- INÍCIO ASSINATURA 4 -->
+                <!-- INÍCIO ASSINATURA 4 (FRANÇAIS) -->
                 <table class="frignanis-resp-table" cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 1.4; color: #14294A; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; max-width: 580px; width: 100%;">
                     <tr>
                         <td valign="middle" width="52" style="width: 52px; max-width: 52px; padding: 0 14px 0 0;">
@@ -617,33 +625,33 @@
                                     </td>
                                 </tr>
                                 <tr>
-                                    <td style="padding-bottom: 4px; font-size: 11px; color: #64748b; font-family: Georgia, 'Times New Roman', serif; font-style: italic;">
-                                        &ldquo;A ponte entre a Itália e o mundo&rdquo;
+                                    <td id="m-slogan" style="padding-bottom: 4px; font-size: 11px; color: #64748b; font-family: Georgia, 'Times New Roman', serif; font-style: italic;">
+                                        &laquo;&nbsp;Le pont entre l’Italie et le monde&nbsp;&raquo;
                                     </td>
                                 </tr>
                                 <tr>
-                                    <td style="padding-bottom: 6px; font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; color: #334155;">
-                                        <strong>WhatsApp &amp; Tel:</strong> 
+                                    <td id="m-contacts" style="padding-bottom: 6px; font-family: Arial, Helvetica, sans-serif; font-size: 11.5px; color: #334155;">
+                                        <strong>WhatsApp &amp; T&eacute;l. :</strong> 
                                         <a href="https://wa.me/352621766684" target="_blank" rel="noopener" style="color: #14294A; text-decoration: none; font-weight: 600;">
                                             +352 621 766 684
                                         </a> 
                                         &nbsp;|&nbsp; 
-                                        <strong>E-mail:</strong> 
+                                        <strong>E-mail :</strong> 
                                         <a href="mailto:info@frignanis.com" style="color: #A8843A; text-decoration: none; font-weight: 500;">
                                             info@frignanis.com
                                         </a> 
                                         &nbsp;|&nbsp; 
-                                        <strong>Web:</strong> 
+                                        <strong>Site :</strong> 
                                         <a href="https://www.frignanis.com" target="_blank" rel="noopener" style="color: #A8843A; text-decoration: none; font-weight: 500;">
                                             frignanis.com
                                         </a>
                                     </td>
                                 </tr>
                                 <tr>
-                                    <td style="font-size: 10px; color: #78716c; letter-spacing: 0.3px; padding-top: 4px; border-top: 1px dashed #d6d3d1;">
-                                        <span style="color: #2E7D4F;">●</span> Vinhos de Terroir &nbsp;&bull;&nbsp; 
-                                        <span style="color: #A8843A;">●</span> Iguarias Gourmet &amp; Biológicas &nbsp;&bull;&nbsp; 
-                                        <span style="color: #B3261E;">●</span> Art Decor / Cooking Supreme
+                                    <td id="m-categories" style="font-size: 10px; color: #78716c; letter-spacing: 0.3px; padding-top: 4px; border-top: 1px dashed #d6d3d1;">
+                                        <span style="color: #2E7D4F;">●</span> Vins de Terroir &nbsp;&bull;&nbsp; 
+                                        <span style="color: #A8843A;">●</span> &Eacute;picerie Fine &amp; Produits Biologiques &nbsp;&bull;&nbsp; 
+                                        <span style="color: #B3261E;">●</span> Art D&eacute;cor / Cooking Supreme
                                     </td>
                                 </tr>
                             </table>
@@ -653,9 +661,11 @@
                 <!-- FIM ASSINATURA 4 -->
             </div>
             <div class="actions-row">
-                <button class="copy-btn" onclick="copySignature('sig-3', 'msg-3')">📋 Copiar Assinatura Formatada</button>
-                <span id="msg-3" class="copy-msg">✓ Copiado com sucesso!</span>
+                <button class="copy-btn" onclick="copySignature('sig-3', 'msg-3')">📋 Copier la Signature Formatée</button>
+                <span id="msg-3" class="copy-msg">✓ Copié avec succès !</span>
             </div>
+            <textarea id="raw-3" class="raw-code" readonly></textarea>
+        </div>
             <textarea id="raw-3" class="raw-code" readonly></textarea>
         </div>
 
@@ -696,6 +706,37 @@
         const rawEl = document.getElementById('raw-' + i);
         if (sigEl && rawEl) {
             rawEl.value = sigEl.innerHTML.trim();
+        }
+    }
+
+    function changeMinimalistLang(lang) {
+        document.querySelectorAll('#lang-fr, #lang-pt, #lang-en').forEach(b => b.classList.remove('active'));
+        const elSlogan = document.getElementById('m-slogan');
+        const elContacts = document.getElementById('m-contacts');
+        const elCategories = document.getElementById('m-categories');
+        
+        if (lang === 'fr') {
+            document.getElementById('lang-fr').classList.add('active');
+            elSlogan.innerHTML = '&laquo;&nbsp;Le pont entre l’Italie et le monde&nbsp;&raquo;';
+            elContacts.innerHTML = '<strong>WhatsApp &amp; T&eacute;l. :</strong> <a href="https://wa.me/352621766684" target="_blank" rel="noopener" style="color: #14294A; text-decoration: none; font-weight: 600;">+352 621 766 684</a> &nbsp;|&nbsp; <strong>E-mail :</strong> <a href="mailto:info@frignanis.com" style="color: #A8843A; text-decoration: none; font-weight: 500;">info@frignanis.com</a> &nbsp;|&nbsp; <strong>Site :</strong> <a href="https://www.frignanis.com" target="_blank" rel="noopener" style="color: #A8843A; text-decoration: none; font-weight: 500;">frignanis.com</a>';
+            elCategories.innerHTML = '<span style="color: #2E7D4F;">●</span> Vins de Terroir &nbsp;&bull;&nbsp; <span style="color: #A8843A;">●</span> &Eacute;picerie Fine &amp; Produits Biologiques &nbsp;&bull;&nbsp; <span style="color: #B3261E;">●</span> Art D&eacute;cor / Cooking Supreme';
+        } else if (lang === 'pt') {
+            document.getElementById('lang-pt').classList.add('active');
+            elSlogan.innerHTML = '&ldquo;A ponte entre a Itália e o mundo&rdquo;';
+            elContacts.innerHTML = '<strong>WhatsApp &amp; Tel:</strong> <a href="https://wa.me/352621766684" target="_blank" rel="noopener" style="color: #14294A; text-decoration: none; font-weight: 600;">+352 621 766 684</a> &nbsp;|&nbsp; <strong>E-mail:</strong> <a href="mailto:info@frignanis.com" style="color: #A8843A; text-decoration: none; font-weight: 500;">info@frignanis.com</a> &nbsp;|&nbsp; <strong>Web:</strong> <a href="https://www.frignanis.com" target="_blank" rel="noopener" style="color: #A8843A; text-decoration: none; font-weight: 500;">frignanis.com</a>';
+            elCategories.innerHTML = '<span style="color: #2E7D4F;">●</span> Vinhos de Terroir &nbsp;&bull;&nbsp; <span style="color: #A8843A;">●</span> Iguarias Gourmet &amp; Biológicas &nbsp;&bull;&nbsp; <span style="color: #B3261E;">●</span> Art Decor / Cooking Supreme';
+        } else if (lang === 'en') {
+            document.getElementById('lang-en').classList.add('active');
+            elSlogan.innerHTML = '&ldquo;The bridge between Italy and the world&rdquo;';
+            elContacts.innerHTML = '<strong>WhatsApp &amp; Phone:</strong> <a href="https://wa.me/352621766684" target="_blank" rel="noopener" style="color: #14294A; text-decoration: none; font-weight: 600;">+352 621 766 684</a> &nbsp;|&nbsp; <strong>Email:</strong> <a href="mailto:info@frignanis.com" style="color: #A8843A; text-decoration: none; font-weight: 500;">info@frignanis.com</a> &nbsp;|&nbsp; <strong>Web:</strong> <a href="https://www.frignanis.com" target="_blank" rel="noopener" style="color: #A8843A; text-decoration: none; font-weight: 500;">frignanis.com</a>';
+            elCategories.innerHTML = '<span style="color: #2E7D4F;">●</span> Terroir Wines &nbsp;&bull;&nbsp; <span style="color: #A8843A;">●</span> Gourmet &amp; Organic Delicacies &nbsp;&bull;&nbsp; <span style="color: #B3261E;">●</span> Art Decor / Cooking Supreme';
+        }
+
+        // Atualiza a caixa de código bruto
+        const sig3 = document.getElementById('sig-3');
+        const raw3 = document.getElementById('raw-3');
+        if (sig3 && raw3) {
+            raw3.value = sig3.innerHTML.trim();
         }
     }
 
